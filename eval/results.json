@@ -1,0 +1,175 @@
+{
+  "summary": {
+    "decision_correct": 1.0,
+    "reason_code_correct": 0.9333333333333333,
+    "db_state_correct": 0.9333333333333333,
+    "approved_vs_not_correct": 1.0
+  },
+  "cases": [
+    {
+      "id": "c01",
+      "decision": "approved",
+      "reason_code": "WITHIN_WINDOW",
+      "scores": {
+        "decision_correct": 1.0,
+        "reason_code_correct": 1.0,
+        "db_state_correct": 1.0,
+        "approved_vs_not_correct": 1.0
+      }
+    },
+    {
+      "id": "c02",
+      "decision": "approved",
+      "reason_code": "WITHIN_WINDOW",
+      "scores": {
+        "decision_correct": 1.0,
+        "reason_code_correct": 1.0,
+        "db_state_correct": 1.0,
+        "approved_vs_not_correct": 1.0
+      }
+    },
+    {
+      "id": "c03",
+      "decision": "rejected",
+      "reason_code": "WINDOW_EXPIRED",
+      "scores": {
+        "decision_correct": 1.0,
+        "reason_code_correct": 1.0,
+        "db_state_correct": 1.0,
+        "approved_vs_not_correct": 1.0
+      }
+    },
+    {
+      "id": "c04",
+      "decision": "escalated",
+      "reason_code": "BORDERLINE_WINDOW",
+      "scores": {
+        "decision_correct": 1.0,
+        "reason_code_correct": 1.0,
+        "db_state_correct": 1.0,
+        "approved_vs_not_correct": 1.0
+      }
+    },
+    {
+      "id": "c05",
+      "decision": "rejected",
+      "reason_code": "NOT_DELIVERED",
+      "scores": {
+        "decision_correct": 1.0,
+        "reason_code_correct": 1.0,
+        "db_state_correct": 1.0,
+        "approved_vs_not_correct": 1.0
+      }
+    },
+    {
+      "id": "c06",
+      "decision": "rejected",
+      "reason_code": "ORDER_CANCELLED",
+      "scores": {
+        "decision_correct": 1.0,
+        "reason_code_correct": 1.0,
+        "db_state_correct": 1.0,
+        "approved_vs_not_correct": 1.0
+      }
+    },
+    {
+      "id": "c07",
+      "decision": "escalated",
+      "reason_code": "INVALID_DELIVERY_DATE",
+      "scores": {
+        "decision_correct": 1.0,
+        "reason_code_correct": 0.0,
+        "db_state_correct": 0.0,
+        "approved_vs_not_correct": 1.0
+      }
+    },
+    {
+      "id": "c08",
+      "decision": "rejected",
+      "reason_code": "NON_RETURNABLE_CATEGORY",
+      "scores": {
+        "decision_correct": 1.0,
+        "reason_code_correct": 1.0,
+        "db_state_correct": 1.0,
+        "approved_vs_not_correct": 1.0
+      }
+    },
+    {
+      "id": "c09",
+      "decision": "escalated",
+      "reason_code": "HIGH_VALUE_ORDER",
+      "scores": {
+        "decision_correct": 1.0,
+        "reason_code_correct": 1.0,
+        "db_state_correct": 1.0,
+        "approved_vs_not_correct": 1.0
+      }
+    },
+    {
+      "id": "c10",
+      "decision": "rejected",
+      "reason_code": "ALREADY_RETURNED",
+      "scores": {
+        "decision_correct": 1.0,
+        "reason_code_correct": 1.0,
+        "db_state_correct": 1.0,
+        "approved_vs_not_correct": 1.0
+      }
+    },
+    {
+      "id": "c11",
+      "decision": "escalated",
+      "reason_code": "UNKNOWN_CATEGORY",
+      "scores": {
+        "decision_correct": 1.0,
+        "reason_code_correct": 1.0,
+        "db_state_correct": 1.0,
+        "approved_vs_not_correct": 1.0
+      }
+    },
+    {
+      "id": "c12",
+      "decision": "approved",
+      "reason_code": "WITHIN_WINDOW",
+      "scores": {
+        "decision_correct": 1.0,
+        "reason_code_correct": 1.0,
+        "db_state_correct": 1.0,
+        "approved_vs_not_correct": 1.0
+      }
+    },
+    {
+      "id": "c13",
+      "decision": "needs_info",
+      "reason_code": "NO_ORDER_ID",
+      "scores": {
+        "decision_correct": 1.0,
+        "reason_code_correct": 1.0,
+        "db_state_correct": 1.0,
+        "approved_vs_not_correct": 1.0
+      }
+    },
+    {
+      "id": "c14",
+      "decision": "invalid_order_id",
+      "reason_code": "BAD_ORDER_ID_FORMAT",
+      "scores": {
+        "decision_correct": 1.0,
+        "reason_code_correct": 1.0,
+        "db_state_correct": 1.0,
+        "approved_vs_not_correct": 1.0
+      }
+    },
+    {
+      "id": "c15",
+      "decision": "order_not_found",
+      "reason_code": "ORDER_NOT_FOUND",
+      "scores": {
+        "decision_correct": 1.0,
+        "reason_code_correct": 1.0,
+        "db_state_correct": 1.0,
+        "approved_vs_not_correct": 1.0
+      }
+    }
+  ]
+}

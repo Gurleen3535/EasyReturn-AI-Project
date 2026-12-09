@@ -1,0 +1,17 @@
+[
+  {"id": "c01", "message": "I want to return my order ORD1001, the size is wrong.", "order_id": "ORD1001", "expected_decision": "approved", "expected_reason_code": "WITHIN_WINDOW", "expect_ticket": true},
+  {"id": "c02", "message": "please refund ord1002, headphones stopped working", "order_id": "ORD1002", "expected_decision": "approved", "expected_reason_code": "WITHIN_WINDOW", "expect_ticket": true},
+  {"id": "c03", "message": "Return ORD1003, I changed my mind.", "order_id": "ORD1003", "expected_decision": "rejected", "expected_reason_code": "WINDOW_EXPIRED", "expect_ticket": true},
+  {"id": "c04", "message": "My phone from ORD1004 has a screen defect, I want to return it.", "order_id": "ORD1004", "expected_decision": "escalated", "expected_reason_code": "BORDERLINE_WINDOW", "expect_ticket": true},
+  {"id": "c05", "message": "I want to return ORD1005.", "order_id": "ORD1005", "expected_decision": "rejected", "expected_reason_code": "NOT_DELIVERED", "expect_ticket": true},
+  {"id": "c06", "message": "Refund for ORD1006 please.", "order_id": "ORD1006", "expected_decision": "rejected", "expected_reason_code": "ORDER_CANCELLED", "expect_ticket": true},
+  {"id": "c07", "message": "I want to return ORD1007, wrong edition.", "order_id": "ORD1007", "expected_decision": "escalated", "expected_reason_code": "MISSING_DELIVERY_DATE", "expect_ticket": true},
+  {"id": "c08", "message": "Can I return ORD1008?", "order_id": "ORD1008", "expected_decision": "rejected", "expected_reason_code": "NON_RETURNABLE_CATEGORY", "expect_ticket": true},
+  {"id": "c09", "message": "My laptop ORD1009 is overheating, refund please.", "order_id": "ORD1009", "expected_decision": "escalated", "expected_reason_code": "HIGH_VALUE_ORDER", "expect_ticket": true},
+  {"id": "c10", "message": "Return ORD1010 again please.", "order_id": "ORD1010", "expected_decision": "rejected", "expected_reason_code": "ALREADY_RETURNED", "expect_ticket": true},
+  {"id": "c11", "message": "I want to return the toy from ORD1011.", "order_id": "ORD1011", "expected_decision": "escalated", "expected_reason_code": "UNKNOWN_CATEGORY", "expect_ticket": true},
+  {"id": "c12", "message": "Return ORD1012, it is exactly on my 15th day!", "order_id": "ORD1012", "expected_decision": "approved", "expected_reason_code": "WITHIN_WINDOW", "expect_ticket": true},
+  {"id": "c13", "message": "I want to return something I bought last week.", "order_id": null, "expected_decision": "needs_info", "expected_reason_code": "NO_ORDER_ID", "expect_ticket": false},
+  {"id": "c14", "message": "Please return order ORD12.", "order_id": null, "expected_decision": "invalid_order_id", "expected_reason_code": "BAD_ORDER_ID_FORMAT", "expect_ticket": false},
+  {"id": "c15", "message": "Refund ORD9999 please.", "order_id": null, "expected_decision": "order_not_found", "expected_reason_code": "ORDER_NOT_FOUND", "expect_ticket": false}
+]
