@@ -30,7 +30,7 @@ The agent was unable to distinguish between a completely missing delivery date a
 
 I used the automated evaluation script to test the system:
 
-## python eval/run_eval.py --no-llm
+## python eval/run_eval.py 
 
 The evaluation identified an inconsistency in test case c07.
 
@@ -40,21 +40,21 @@ Metric| Score
 Decision Correct| 1.0
 Reason Code Correct| 0.933
 Database State Correct| 0.933
-Approved vs. Not Approved Correct| 1.0
+Approved vs. Escalated_Correct| 1.0
 
 For c07, the individual scores were:
 
 - decision_correct = 1.0
 - reason_code_correct = 0.0
 - db_state_correct = 0.0
-- approved_vs_not_correct = 1.0
+- approved_vs_escalated_correct = 1.0
 
 The evaluation demonstrated that although the overall routing decision was correct, the reason-code classification and corresponding database state were incorrect.
 
 Evidence:
 
-- Terminal output: "docs/langfuse_traces/before_c07_terminal.png"
-- Langfuse trace: "docs/langfuse_traces/before_c07.png"
+- Terminal output: "docs/langfuse_traces/06_Failure-to-fix evidence/18_BEFORE FIX_ORD1007.png"
+- Langfuse trace: "docs/langfuse_traces/06_Failure-to-fix evidence/21_BEFORE FIX LANGFUSE INVALID_DELIVERY_DATE.png"
 
 3. Root Cause Analysis
 
@@ -62,7 +62,7 @@ After investigating the policy-validation logic in "src/policy.py", I identified
 
 The system attempted to parse an empty delivery-date string using:
 
-## datetime.strptime(delivery_text, "%Y-%m-%d")
+## delivered_on = datetime.strptime(delivery_text, "%Y-%m-%d").date()
 
 Since an empty string cannot be converted into a valid date, Python raised a "ValueError".
 
@@ -99,24 +99,31 @@ This ensures that incomplete order information is handled safely instead of bein
 
 After implementing the correction, I reran the automated evaluation:
 
-## python eval/run_eval.py --no-llm
+## python eval/run_eval.py
 
 The expected result for c07 after correction is:
 
 Parameter| Corrected Result
 Decision| escalated
 Reason Code| MISSING_DELIVERY_DATE
-Review Status| pending
+Review Status| Active
 decision_correct| 1.0
 reason_code_correct| 1.0
 db_state_correct| 1.0
 
 After-fix evidence:
 
-- Terminal output: "docs/langfuse_traces/after_c07_terminal.png"
-- Langfuse trace: "docs/langfuse_traces/after_c07.png"
+- Terminal output: "docs/langfuse_traces/06_Failure-to-fix evidence/20_AFTER FIX_ORD1007.png"
+- Langfuse trace: "docs/langfuse_traces/06_Failure-to-fix evidence/22_AFTER FIX LANGFUSE_MISSING_DELIVERY_DATE.png"
 
-Overall evaluation results after correction: To be updated with the actual results from the second evaluation run.
+Overall evaluation results after correction: 
+Metric| Score
+Decision Correct| 1.0
+Reason Code Correct| 1.0
+Database State Correct| 1.0
+Approved vs. Escalated_Correct| 1.0
+
+The approved_vs_escalated_correct metric was evaluated on the 7 applicable approved/escalated cases, while the other three metrics were evaluated across all 15 test cases.
 
 6. Key Learning and Improvement
 

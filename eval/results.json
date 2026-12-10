@@ -1,10 +1,12 @@
 {
   "summary": {
     "decision_correct": 1.0,
-    "reason_code_correct": 0.9333333333333333,
-    "db_state_correct": 0.9333333333333333,
-    "approved_vs_not_correct": 1.0
+    "reason_code_correct": 1.0,
+    "db_state_correct": 1.0,
+    "approved_vs_escalated_correct": 1.0
   },
+  "binary_evaluation_cases": 7,
+  "total_cases": 15,
   "cases": [
     {
       "id": "c01",
@@ -14,7 +16,7 @@
         "decision_correct": 1.0,
         "reason_code_correct": 1.0,
         "db_state_correct": 1.0,
-        "approved_vs_not_correct": 1.0
+        "approved_vs_escalated_correct": 1.0
       }
     },
     {
@@ -25,7 +27,7 @@
         "decision_correct": 1.0,
         "reason_code_correct": 1.0,
         "db_state_correct": 1.0,
-        "approved_vs_not_correct": 1.0
+        "approved_vs_escalated_correct": 1.0
       }
     },
     {
@@ -35,8 +37,7 @@
       "scores": {
         "decision_correct": 1.0,
         "reason_code_correct": 1.0,
-        "db_state_correct": 1.0,
-        "approved_vs_not_correct": 1.0
+        "db_state_correct": 1.0
       }
     },
     {
@@ -47,7 +48,7 @@
         "decision_correct": 1.0,
         "reason_code_correct": 1.0,
         "db_state_correct": 1.0,
-        "approved_vs_not_correct": 1.0
+        "approved_vs_escalated_correct": 1.0
       }
     },
     {
@@ -57,8 +58,7 @@
       "scores": {
         "decision_correct": 1.0,
         "reason_code_correct": 1.0,
-        "db_state_correct": 1.0,
-        "approved_vs_not_correct": 1.0
+        "db_state_correct": 1.0
       }
     },
     {
@@ -68,19 +68,18 @@
       "scores": {
         "decision_correct": 1.0,
         "reason_code_correct": 1.0,
-        "db_state_correct": 1.0,
-        "approved_vs_not_correct": 1.0
+        "db_state_correct": 1.0
       }
     },
     {
       "id": "c07",
       "decision": "escalated",
-      "reason_code": "INVALID_DELIVERY_DATE",
+      "reason_code": "MISSING_DELIVERY_DATE",
       "scores": {
         "decision_correct": 1.0,
-        "reason_code_correct": 0.0,
-        "db_state_correct": 0.0,
-        "approved_vs_not_correct": 1.0
+        "reason_code_correct": 1.0,
+        "db_state_correct": 1.0,
+        "approved_vs_escalated_correct": 1.0
       }
     },
     {
@@ -90,8 +89,7 @@
       "scores": {
         "decision_correct": 1.0,
         "reason_code_correct": 1.0,
-        "db_state_correct": 1.0,
-        "approved_vs_not_correct": 1.0
+        "db_state_correct": 1.0
       }
     },
     {
@@ -102,7 +100,7 @@
         "decision_correct": 1.0,
         "reason_code_correct": 1.0,
         "db_state_correct": 1.0,
-        "approved_vs_not_correct": 1.0
+        "approved_vs_escalated_correct": 1.0
       }
     },
     {
@@ -112,8 +110,7 @@
       "scores": {
         "decision_correct": 1.0,
         "reason_code_correct": 1.0,
-        "db_state_correct": 1.0,
-        "approved_vs_not_correct": 1.0
+        "db_state_correct": 1.0
       }
     },
     {
@@ -124,7 +121,7 @@
         "decision_correct": 1.0,
         "reason_code_correct": 1.0,
         "db_state_correct": 1.0,
-        "approved_vs_not_correct": 1.0
+        "approved_vs_escalated_correct": 1.0
       }
     },
     {
@@ -135,7 +132,7 @@
         "decision_correct": 1.0,
         "reason_code_correct": 1.0,
         "db_state_correct": 1.0,
-        "approved_vs_not_correct": 1.0
+        "approved_vs_escalated_correct": 1.0
       }
     },
     {
@@ -145,8 +142,7 @@
       "scores": {
         "decision_correct": 1.0,
         "reason_code_correct": 1.0,
-        "db_state_correct": 1.0,
-        "approved_vs_not_correct": 1.0
+        "db_state_correct": 1.0
       }
     },
     {
@@ -156,8 +152,7 @@
       "scores": {
         "decision_correct": 1.0,
         "reason_code_correct": 1.0,
-        "db_state_correct": 1.0,
-        "approved_vs_not_correct": 1.0
+        "db_state_correct": 1.0
       }
     },
     {
@@ -167,8 +162,7 @@
       "scores": {
         "decision_correct": 1.0,
         "reason_code_correct": 1.0,
-        "db_state_correct": 1.0,
-        "approved_vs_not_correct": 1.0
+        "db_state_correct": 1.0
       }
     }
   ]
