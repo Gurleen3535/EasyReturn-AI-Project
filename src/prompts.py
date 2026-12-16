@@ -1,3 +1,4 @@
+# This file stores the prompts used by the LLM to generate clear explanations of return decisions.
 PROMPT_VERSION = "v1"
 
 EXPLAIN_SYSTEM_PROMPT = """You are EasyReturn AI, a polite customer support assistant for an online shop.

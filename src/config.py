@@ -1,3 +1,4 @@
+# This file manages application configuration, model settings, and environment variables.
 import os
 from pathlib import Path
 

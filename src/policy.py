@@ -1,3 +1,4 @@
+# This file contains deterministic business rules for approving, rejecting, or escalating return requests.
 from datetime import date, datetime
 
 # Return window (in days) for each product category

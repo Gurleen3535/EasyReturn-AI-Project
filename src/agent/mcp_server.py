@@ -1,3 +1,4 @@
+# This file defines the custom FastMCP server for return-policy verification and decision ticket logging.
 import json
 import sys
 from pathlib import Path

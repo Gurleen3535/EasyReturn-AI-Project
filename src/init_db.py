@@ -1,3 +1,4 @@
+# This file initializes the SQLite database and prepares sample e-commerce order records.
 import sys
 from pathlib import Path
 

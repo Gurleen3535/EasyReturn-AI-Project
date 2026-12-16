@@ -1,3 +1,4 @@
+# This file runs automated agent evaluations and verifies decision accuracy and database state.
 import argparse
 import asyncio
 import json

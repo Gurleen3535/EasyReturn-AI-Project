@@ -1,3 +1,4 @@
+# This file manages SQLite database connections and operations for retrieving order and ticket information.
 import sqlite3
 from datetime import date, datetime, timedelta
 
